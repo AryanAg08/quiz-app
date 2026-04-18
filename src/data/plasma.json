@@ -1,0 +1,1227 @@
+{
+  "id": "plasma_physics",
+  "title": "Plasma Physics",
+  "weekCount": 13,
+  "weekLabels": {
+    "1": "Plasma & States of Matter",
+    "2": "Plasma Properties & Criteria",
+    "3": "Debye Length, Plasma Approximation & Kinetic Theory",
+    "4": "Particle Motion, Larmor Radius & Cyclotron Frequency",
+    "5": "Particle Drifts & Helical Motion",
+    "6": "Magnetic Mirror, Drifts & Plasma Confinement",
+    "7": "Plasma Heating, Polarization Drift & Magnetic Moment",
+    "8": "Fluid Description of Plasma & MHD",
+    "9": "Plasma as a Fluid, MHD & Diamagnetic Drift",
+    "10": "Plasma Waves, Dispersion & Oscillations",
+    "11": "Ion Acoustic Waves & Electromagnetic Waves in Plasma",
+    "12": "Diffusion, Mobility & Collisions in Plasma",
+    "13": "Plasma Instabilities, Diffusion & Surface Engineering"
+  },
+  "weekSizes": [
+    5,
+    10,
+    7,
+    8,
+    8,
+    10,
+    7,
+    8,
+    8,
+    9,
+    8,
+    10,
+    10
+  ],
+  "questions": [
+    {
+      "q": "The fourth state of matter is",
+      "type": "mcq",
+      "o": [
+        "liquid",
+        "plasma",
+        "solid",
+        "Bose-Einstein condensate",
+        "gas"
+      ],
+      "a": "plasma"
+    },
+    {
+      "q": "The plasma state comprises more than ___ percent of all known matter.",
+      "type": "fill",
+      "a": "99",
+      "range": [
+        98.9,
+        99.9
+      ]
+    },
+    {
+      "q": "The common form(s) of plasma is(are) seen in",
+      "type": "multi",
+      "o": [
+        "Neon signs",
+        "Lightning",
+        "Air",
+        "Stars",
+        "Ionosphere"
+      ],
+      "a": [
+        "Neon signs",
+        "Lightning",
+        "Stars",
+        "Ionosphere"
+      ]
+    },
+    {
+      "q": "The ionised layer of the atmosphere, containing plasma, is known as",
+      "type": "mcq",
+      "o": [
+        "Thermosphere",
+        "Exosphere",
+        "Heterosphere",
+        "Ionosphere",
+        "Troposphere"
+      ],
+      "a": "Ionosphere"
+    },
+    {
+      "q": "Plasma is the ionised gas contains ___ in about equal numbers.",
+      "type": "fill",
+      "a": "electrons and ions"
+    },
+    {
+      "q": "Plasma contains the following type of species",
+      "type": "mcq",
+      "o": [
+        "Electrons",
+        "Positive ions",
+        "Neutral species",
+        "All the above"
+      ],
+      "a": "All the above"
+    },
+    {
+      "q": "The properties of plasma are dependent upon the particle interactions and the existence of",
+      "type": "mcq",
+      "o": [
+        "Positive ions",
+        "Negative charges",
+        "Collective effects",
+        "High density"
+      ],
+      "a": "Collective effects"
+    },
+    {
+      "q": "Plasma is referred to as cold plasma when there are no",
+      "type": "mcq",
+      "o": [
+        "thermal motions",
+        "electrons",
+        "ions",
+        "neutral species"
+      ],
+      "a": "thermal motions"
+    },
+    {
+      "q": "Plasma can be produced by",
+      "type": "mcq",
+      "o": [
+        "Electric discharge in a gas",
+        "Decreasing the temperature of a substance",
+        "Increasing the pressure",
+        "None of the above"
+      ],
+      "a": "Electric discharge in a gas"
+    },
+    {
+      "q": "If the electron density is given to be 2 × 10^18 m^-3, in a plasma system, the electron plasma frequency is ___ GHz.",
+      "type": "fill",
+      "a": "12.7",
+      "range": [
+        12,
+        13
+      ]
+    },
+    {
+      "q": "Plasma are generally very good",
+      "type": "mcq",
+      "o": [
+        "Thermal conductors",
+        "Semiconductors",
+        "Insulators",
+        "None of these"
+      ],
+      "a": "Thermal conductors"
+    },
+    {
+      "q": "In Plasma, the Debye's shielding of electrostatic field is a consequence of",
+      "type": "mcq",
+      "o": [
+        "Collective behavior of plasma",
+        "Particle behavior of plasma",
+        "fluid behavior of plasma",
+        "Magnetic field"
+      ],
+      "a": "Collective behavior of plasma"
+    },
+    {
+      "q": "One of the plasma criteria states that",
+      "type": "mcq",
+      "o": [
+        "The collision frequency must be greater than the plasma frequency",
+        "The collision frequency must be equal to the plasma frequency",
+        "The collision frequency must be less than plasma frequency",
+        "There will be no collisions in plasma"
+      ],
+      "a": "The collision frequency must be less than plasma frequency"
+    },
+    {
+      "q": "A measure of the distance over which the influence of the electric field of an individual charged particle is experienced by the other charged particles inside the plasma known as",
+      "type": "mcq",
+      "o": [
+        "Mean freepath",
+        "skin depth",
+        "Debye's length",
+        "Optical thickness"
+      ],
+      "a": "Debye's length"
+    },
+    {
+      "q": "An example of highly energetic and dense plasma is",
+      "type": "mcq",
+      "o": [
+        "Fluorescent lamps",
+        "Core of the stars",
+        "Plasma displays",
+        "Flames"
+      ],
+      "a": "Core of the stars"
+    },
+    {
+      "q": "The Maxwell-Boltzmann distribution function is a measure of the",
+      "type": "multi",
+      "o": [
+        "Pressure of a sample of gas",
+        "Isotropic distribution of random velocities",
+        "Number of particles in a sample",
+        "Mean molecular energy of a sample"
+      ],
+      "a": [
+        "Isotropic distribution of random velocities",
+        "Mean molecular energy of a sample"
+      ]
+    },
+    {
+      "q": "In a gas discharge, the typical values for temperature and electron density are around 2 × 10^4 K and 10^16 m^-3 respectively. Find the Debye's length (in micrometer) for this plasma system.",
+      "type": "fill",
+      "a": "97",
+      "range": [
+        95,
+        100
+      ]
+    },
+    {
+      "q": "Select the correct statement in the context of the validity of Plasma approximation",
+      "type": "multi",
+      "o": [
+        "The number of electrons inside a Debye sphere must be very large",
+        "The average distance between the electrons must be very small in comparison to the Debye's length",
+        "The physical dimensions of the system be large compared to the Debye's length",
+        "The average distance between electrons must be very large compared to the Debye length"
+      ],
+      "a": [
+        "The number of electrons inside a Debye sphere must be very large",
+        "The average distance between the electrons must be very small in comparison to the Debye's length",
+        "The physical dimensions of the system be large compared to the Debye's length"
+      ]
+    },
+    {
+      "q": "Compute N_D for a glow discharge with n = 10^16 m^-3 and temperature of 2 eV. (Answer in ___ × 10^3 particles per unit volume.)",
+      "type": "fill",
+      "a": "47",
+      "range": [
+        45,
+        50
+      ]
+    },
+    {
+      "q": "The Debye length, also called as linearised Debye length, relies on the",
+      "type": "multi",
+      "o": [
+        "Temperature",
+        "Pressure of the plasma",
+        "Density of the plasma",
+        "Volume of the plasma",
+        "Mass of particle"
+      ],
+      "a": [
+        "Temperature",
+        "Density of the plasma"
+      ]
+    },
+    {
+      "q": "The average kinetic energy of the particle in an ionized gas moving along the magnetic field lines is",
+      "type": "mcq",
+      "o": [
+        "3kT/2",
+        "kT/2",
+        "kT",
+        "2kT"
+      ],
+      "a": "kT/2"
+    },
+    {
+      "q": "The three conditions, an ionized gas must satisfy to be classified as 'Plasma' (All symbols hold their usual meanings)",
+      "type": "multi",
+      "o": [
+        "λ_D << L",
+        "N_D << 1",
+        "N_D >> 1",
+        "Volume of the plasma",
+        "ω_c τ < 1",
+        "ω_c τ > 1"
+      ],
+      "a": [
+        "λ_D << L",
+        "N_D >> 1",
+        "ω_c τ > 1"
+      ]
+    },
+    {
+      "q": "The radius of gyration (Larmor radius) of an O+ ion and an electron under the influence of an uniform and static magnetic field will be ___ and ___ respectively.",
+      "type": "mcq",
+      "o": [
+        "large, small",
+        "large, large",
+        "small, large",
+        "small, small"
+      ],
+      "a": "large, small"
+    },
+    {
+      "q": "Calculate the cyclotron frequency (in MHz) for an electron in the Earth's ionosphere at 300 km altitude. Where, the magnetic flux density B = 0.5 × 10^-4 Tesla, considering that the electron moves at a thermal velocity with T=1000 K. (The Boltzmann's constant k_B = 1.38 × 10^-23 J/K).",
+      "type": "fill",
+      "a": "1.4",
+      "range": [
+        1,
+        2
+      ]
+    },
+    {
+      "q": "If an electron and an ion are moving in an uniform external electric field, find the correct statement.",
+      "type": "mcq",
+      "o": [
+        "The ion moves faster while the electron stays undisplaced",
+        "The electron moves faster while the ion stays undisplaced",
+        "Both the electron and ion move with the same speed",
+        "The electron moves faster while the ion moves slower"
+      ],
+      "a": "The electron moves faster while the ion moves slower"
+    },
+    {
+      "q": "Consider two infinite parallel plates at x = ±d, set at potential φ = 0. The space between them is uniformly filled by a gas of density of n particles of charge q. The potential distribution between the plates is",
+      "type": "mcq",
+      "o": [
+        "φ = nq(d−x²) / 2ε",
+        "φ = nq(d²−x²) / 2ε",
+        "φ = nq(d²−x) / 2ε",
+        "φ = nq(d−x) / 2ε"
+      ],
+      "a": "φ = nq(d²−x²) / 2ε"
+    },
+    {
+      "q": "If a charged particle with negligible parallel velocity component moves in an uniform external magnetic field, directed in the north, the particle will not experience an acceleration in the",
+      "type": "mcq",
+      "o": [
+        "East direction",
+        "West direction",
+        "North direction",
+        "vertically upward direction"
+      ],
+      "a": "North direction"
+    },
+    {
+      "q": "Find the Larmor's radius (in m) for a 10 keV electron in the Earth's magnetic field of 5 × 10^-5 Tesla with negligible v_∥",
+      "type": "fill",
+      "a": "6.7",
+      "range": [
+        5,
+        8
+      ]
+    },
+    {
+      "q": "The cyclotron radius (in mm) for a 3.5 MeV He++ ash particle in an 3.428 Tesla DT fusion reactor will be ___",
+      "type": "fill",
+      "a": "77",
+      "range": [
+        75,
+        80
+      ]
+    },
+    {
+      "q": "The gyration frequency and the radius of gyration for a 1 MeV proton in a sunspot region of the solar photosphere, considering B=0.1 Tesla are respectively.",
+      "type": "mcq",
+      "o": [
+        "1.52 kHz and 1.45 m",
+        "15.2 MHz and 14.5 m",
+        "1.52 MHz and 1.45 m",
+        "15.2 kHz and 14.5 m"
+      ],
+      "a": "1.52 MHz and 1.45 m"
+    },
+    {
+      "q": "A particle gyrating in a uniform magnetic field, the pitch of its helical path with respect to time will",
+      "type": "mcq",
+      "o": [
+        "remain constant",
+        "increases",
+        "decreases",
+        "becomes zero"
+      ],
+      "a": "remain constant"
+    },
+    {
+      "q": "An ion engine has a 1 Tesla magnetic field, and a hydrogen plasma is to be shot out at an E × B velocity of 1000 km/s. How much internal electric field (MV/m) must be present in the plasma? Electric field is ___ (MV/m)",
+      "type": "fill",
+      "a": "1",
+      "range": [
+        0.5,
+        1.5
+      ]
+    },
+    {
+      "q": "Suppose the Earth's magnetic field is 3 × 10^-5 Tesla at the equator and falls off at a rate 1/r³ as for a dipole. Let there be isotropic population of 250 eV protons and 100 keV electrons each with density n = 10^7 m^-3 at r=5 earth radii in the equatorial plane. Compute the ion ∇B drift velocity. (Radius of Earth: 6400 km). The drift velocity is ___ m/s",
+      "type": "fill",
+      "a": "95",
+      "range": [
+        90,
+        100
+      ]
+    },
+    {
+      "q": "Suppose the Earth's magnetic field is 3 × 10^-5 Tesla at the equator and falls off as 1/r³ as for a dipole. Let there be isotropic population of 250 eV protons and 100 keV electrons each with density of n = 10^7 m^-3 at r=5 earth radii in the equatorial plane. The amount of time it takes for an electron to encircle Earth at 5 × R_E is ___ hours. (Radius of Earth R_E = 6400 km)",
+      "type": "fill",
+      "a": "1.5",
+      "range": [
+        1,
+        2
+      ]
+    },
+    {
+      "q": "Imagine a solar wind electron coming towards the Earth from the Sun. In this picture, the direction in which the electron will experience the drift due to the gradient and curvature magnetic fields is?",
+      "type": "mcq",
+      "o": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "a": "East"
+    },
+    {
+      "q": "The magnitude of the drift velocity of a charged particle in the presence of perpendicular electric and magnetic field configuration is independent of",
+      "type": "mcq",
+      "o": [
+        "Charge of the particle",
+        "Electric field",
+        "Magnetic field",
+        "None of these"
+      ],
+      "a": "Charge of the particle"
+    },
+    {
+      "q": "Consider the motion in uniform electric and magnetic fields, and the right half of the orbit by a semicircle corresponding to the ion energy after acceleration by the electric field and the left half corresponding to the deceleration. You may assume that the electric field is weak, so that the fractional change in the perpendicular velocity is small. The drift velocity for two ions of equal mass and charge but different energies will be",
+      "type": "mcq",
+      "o": [
+        "Equal",
+        "Zero",
+        "Dependent on ion energies",
+        "Depends on the masses of ions"
+      ],
+      "a": "Equal"
+    },
+    {
+      "q": "The grad-B drift is in opposite directions for ions and electrons and causes a current ___",
+      "type": "mcq",
+      "o": [
+        "Perpendicular to E",
+        "Perpendicular to both B and E",
+        "Perpendicular to B",
+        "Parallel to B"
+      ],
+      "a": "Perpendicular to B"
+    },
+    {
+      "q": "The drift velocity of a proton in a magnetic field of 20 ĵ μT having a velocity v = 5î + 2ĵ km/s, with a radius of curvature of 7000 km is ___ mm/s.",
+      "type": "mcq",
+      "o": [
+        "1.2",
+        "3.4",
+        "5.7",
+        "0.5"
+      ],
+      "a": "1.2"
+    },
+    {
+      "q": "The curvature and the gradient drift always appear together and both point in the ___.",
+      "type": "mcq",
+      "o": [
+        "Same direction",
+        "Opposite direction",
+        "Perpendicular direction to each other",
+        "None of these"
+      ],
+      "a": "Same direction"
+    },
+    {
+      "q": "A 20-keV deuteron in a large mirror fusion device has a pitch angle θ of 45 degrees at the midplane, and the maximum magnetic field is B=1.4 Tesla. The Larmor's radius is ___ mm.",
+      "type": "fill",
+      "a": "20",
+      "range": [
+        19,
+        21
+      ]
+    },
+    {
+      "q": "The exact location at which magnetic mirroring occurs, depends upon which of the following parameters?",
+      "type": "mcq",
+      "o": [
+        "Mass of the particle",
+        "Velocity of the particle",
+        "Initial pitch angle of the particle",
+        "Charge of the particle"
+      ],
+      "a": "Initial pitch angle of the particle"
+    },
+    {
+      "q": "The basis for one of the primary schemes for plasma confinement i.e., the magnetic mirror is?",
+      "type": "mcq",
+      "o": [
+        "Gradient electric field",
+        "Perpendicular electric and magnetic fields",
+        "Invariance of magnetic moment",
+        "Polarity of the charged particles"
+      ],
+      "a": "Invariance of magnetic moment"
+    },
+    {
+      "q": "Consider an atomic oxygen ion whose guiding center lies on the axis of a magnetic mirror field. The magnetic field at the center of the axis is 0.05 T and varies as B/x along the field direction. If v_⊥ = 8000 km/s, the magnitude of the average force (in μN) at x=5 μm from the center during a gyration is ___. (Mass of atomic oxygen ion is 2.65 × 10^-26 kg)",
+      "type": "fill",
+      "a": "0.1",
+      "range": [
+        0,
+        0.2
+      ]
+    },
+    {
+      "q": "Estimate the ∇B drift (km/s) for an electron at r=1 cm, moving with a velocity of 10000 km/s in a magnetic field of 0.01 T. The gradient in the magnetic field is -B/r and the electron moves with a negligible velocity parallel to the magnetic field.",
+      "type": "fill",
+      "a": "28",
+      "range": [
+        26,
+        30
+      ]
+    },
+    {
+      "q": "In the Earth's magnetosphere, near the equatorial plane, the ring current is directed from ___ and is caused by ___.",
+      "type": "mcq",
+      "o": [
+        "West to east, gradient drift",
+        "West to east, curvature drift",
+        "West to east, Vacuum drifts",
+        "East to west, Vacuum drifts"
+      ],
+      "a": "East to west, Vacuum drifts"
+    },
+    {
+      "q": "A proton moves along the Earth's magnetic field lines at 600 km above the Earth's surface, in its thermal motion. If v_∥ = 1000 km/s and v_⊥ = 1500 km/s are the parallel and perpendicular components of random velocity, and B=0.4 × 10^-4 T, the average centrifugal force is ___ × 10^-22 N. (The radius of the Earth is 6400 km.)",
+      "type": "fill",
+      "a": "2.5",
+      "range": [
+        2,
+        3
+      ]
+    },
+    {
+      "q": "If a magnetic field is bent into a torus for the purpose of confining a thermonuclear plasma, the particles will drift",
+      "type": "mcq",
+      "o": [
+        "In to the torus",
+        "Out of the torus",
+        "Parallel to the field lines",
+        "Anti parallel to the field lines"
+      ],
+      "a": "Out of the torus"
+    },
+    {
+      "q": "A method of plasma heating using the property of the invariance of magnetic moment is known as",
+      "type": "mcq",
+      "o": [
+        "Magnetic mirroring",
+        "Adiabatic compression",
+        "Recombination",
+        "Electric discharge"
+      ],
+      "a": "Adiabatic compression"
+    },
+    {
+      "q": "If an electric field varies as E = 20cos(3t) î V/m, with a given magnetic field B = 0.8 × 10^-5 ĵ T. Find the polarization drift velocity for an electron after 20 seconds.",
+      "type": "fill",
+      "a": "4.5",
+      "range": [
+        4,
+        5
+      ]
+    },
+    {
+      "q": "If an electric field varies as E = 20cos(3t) î V/m, with a given magnetic field B = 0.8 × 10^-5 ĵ T. Find the current density (A/m²) for a plasma system having 10^18 particles/m³",
+      "type": "fill",
+      "a": "0.75",
+      "range": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "q": "It is well known that the magnetic flux through a Larmor's orbit is constant. This statement can be given on the basis of",
+      "type": "mcq",
+      "o": [
+        "Uniform magnetic field",
+        "Uniform electric field",
+        "Invariance of the magnetic moment",
+        "None of these"
+      ],
+      "a": "Invariance of the magnetic moment"
+    },
+    {
+      "q": "A ___ is not produced when a ___ electric field is applied.",
+      "type": "mcq",
+      "o": [
+        "Polarization field, Uniform",
+        "Polarization field, non-uniform",
+        "Drift, Uniform",
+        "Drift, Non-uniform"
+      ],
+      "a": "Polarization field, Uniform"
+    },
+    {
+      "q": "Compute the net current density (in mA/m²) due to the gravitational drift for an isotropic plasma consisting of protons and electrons, each with the density of n = 10^18 m^-3 in the magnetic field of 2 μT at the 5 Earth radii in the equatorial plane. (Radius of Earth = 6400 km.)",
+      "type": "fill",
+      "a": "8.5",
+      "range": [
+        8,
+        9
+      ]
+    },
+    {
+      "q": "In a slowly time varying magnetic field, the particle can be accelerated due to",
+      "type": "mcq",
+      "o": [
+        "Non-uniform magnetic field",
+        "Induced electric field",
+        "Gravitational field",
+        "All the above"
+      ],
+      "a": "Induced electric field"
+    },
+    {
+      "q": "The convective/material derivative of any property of the fluid is the sum of",
+      "type": "mcq",
+      "o": [
+        "Local change and advection",
+        "Local change and convection",
+        "Only local change",
+        "None of these"
+      ],
+      "a": "Local change and advection"
+    },
+    {
+      "q": "The electric and magnetic fields, in the fluid description of plasma, are determined by the",
+      "type": "mcq",
+      "o": [
+        "Influence of external electric fields",
+        "Influence of external magnetic fields",
+        "Positions of the charges",
+        "Positions and motions of the charges"
+      ],
+      "a": "Positions and motions of the charges"
+    },
+    {
+      "q": "The total number of the scalar variables in the complete set of fluid equations are ___",
+      "type": "fill",
+      "a": "16",
+      "range": [
+        15,
+        16
+      ]
+    },
+    {
+      "q": "The conservation of any property of a fluid depends on the ___ caused by the flow of the fluids through the boundary of the control volume.",
+      "type": "mcq",
+      "o": [
+        "Fluxes",
+        "Forces",
+        "Followed path",
+        "None of these"
+      ],
+      "a": "Fluxes"
+    },
+    {
+      "q": "The term u · ∇f in the continuity equation is called",
+      "type": "mcq",
+      "o": [
+        "Compression",
+        "Conduction",
+        "Advection",
+        "Stagnation"
+      ],
+      "a": "Advection"
+    },
+    {
+      "q": "Find the correct statement(s) regarding validity of the magnetohydrodynamics (MHD).",
+      "type": "multi",
+      "o": [
+        "the MHD is valid for very large Debye length and short electron and ion radius of gyration",
+        "The plasma should be quasi-neutral and both the electron and ion temperatures should be equal in MHD approximation",
+        "MHD is valid for time scales lower than the inverse of the Plasma frequency",
+        "MHD is valid for large degree of ionization and high conductivity of plasma"
+      ],
+      "a": [
+        "The plasma should be quasi-neutral and both the electron and ion temperatures should be equal in MHD approximation",
+        "MHD is valid for time scales lower than the inverse of the Plasma frequency",
+        "MHD is valid for large degree of ionization and high conductivity of plasma"
+      ]
+    },
+    {
+      "q": "If ρ = k (constant), in the continuity equation, the fluid is said to be",
+      "type": "mcq",
+      "o": [
+        "In compressible",
+        "Compressible",
+        "Turbulent",
+        "Laminar"
+      ],
+      "a": "In compressible"
+    },
+    {
+      "q": "Identify the continuity equation describing Eulerian and Lagrangian control volumes",
+      "type": "mcq",
+      "o": [
+        "∂u/∂t + n(∇·u) = 0, Du/Dt + ∇·(nu) = 0",
+        "∂n/∂t + n(∇·u) = 0, Dn/Dt + ∇·(nu) = 0",
+        "Dn/Dt + n(∇·u) = 0, ∂n/∂t + ∇·(nu) = 0",
+        "∂n/∂t + n(∇·u) = 0, ∂u/∂t + ∇·(nu) = 0"
+      ],
+      "a": "∂n/∂t + n(∇·u) = 0, Dn/Dt + ∇·(nu) = 0"
+    },
+    {
+      "q": "The electromagnetic effects of the plasma as a fluid can be described by",
+      "type": "multi",
+      "o": [
+        "Maxwell's curl equations",
+        "Conservation of electric charge",
+        "Generalised Ohm's law",
+        "None of the above"
+      ],
+      "a": [
+        "Maxwell's curl equations",
+        "Conservation of electric charge",
+        "Generalised Ohm's law"
+      ]
+    },
+    {
+      "q": "Imagine plasma confined in a tube with unequal distribution creating a clump at the central part of the tube. The electric potential within the tube will be ___.",
+      "type": "mcq",
+      "o": [
+        "Uniform in the whole region",
+        "Zero at the center",
+        "Large at the center",
+        "Small at the center"
+      ],
+      "a": "Large at the center"
+    },
+    {
+      "q": "The low-frequency plasma dielectric constant, for a very large magnetic field (B → ∞) is equal to",
+      "type": "mcq",
+      "o": [
+        "Zero",
+        "Infinite",
+        "Unity",
+        "ε"
+      ],
+      "a": "Unity"
+    },
+    {
+      "q": "A plasma can be considered as a",
+      "type": "mcq",
+      "o": [
+        "Paramagnetic medium",
+        "Ferromagnetic medium",
+        "Diamagnetic medium",
+        "None of these"
+      ],
+      "a": "Diamagnetic medium"
+    },
+    {
+      "q": "If n = 10^16 m^-3 and B=0.1 Tesla, Find the low-frequency plasma dielectric constant for hydrogen.",
+      "type": "fill",
+      "a": "190",
+      "range": [
+        185,
+        195
+      ]
+    },
+    {
+      "q": "The magnitude of the diamagnetic drift does not depend on",
+      "type": "mcq",
+      "o": [
+        "Mass",
+        "Charge",
+        "Magnetic field",
+        "Pressure gradient"
+      ],
+      "a": "Mass"
+    },
+    {
+      "q": "A cylindrically symmetric plasma column in a uniform B, has n(r) = n₀ exp(−r²/r²) and nᵢ = nₑ = n₀ exp(eφ/k_B Tₑ) (Boltzmann relation), then v_E and v_pe are",
+      "type": "mcq",
+      "o": [
+        "Unequal and parallel",
+        "Unequal and opposite",
+        "Equal and parallel",
+        "Equal and opposite"
+      ],
+      "a": "Equal and opposite"
+    },
+    {
+      "q": "The equation of motion establishes the necessary condition for the",
+      "type": "mcq",
+      "o": [
+        "Conservation of mass",
+        "Conservation of momentum",
+        "Conservation of energy",
+        "Conservation of charge density"
+      ],
+      "a": "Conservation of momentum"
+    },
+    {
+      "q": "The slope of a line drawn between any point on the dispersion curve connecting to any point on the x-axis other than the origin is",
+      "type": "mcq",
+      "o": [
+        "Phase velocity",
+        "Group velocity",
+        "Angular frequency",
+        "Direction of the propagation vector"
+      ],
+      "a": "Group velocity"
+    },
+    {
+      "q": "A laboratory plasma with n = 10^16 m^-3, k_B T_e = 2 eV, k_B T_i = 0.1 eV, and B = 0.3 T has a β of approximately",
+      "type": "mcq",
+      "o": [
+        "10^-7",
+        "10^-6",
+        "10^-4",
+        "10^-2"
+      ],
+      "a": "10^-7"
+    },
+    {
+      "q": "The phase velocity of electromagnetic waves in a plasma is",
+      "type": "mcq",
+      "o": [
+        "always > c",
+        "never > c",
+        "sometimes > c",
+        "always < c"
+      ],
+      "a": "always < c"
+    },
+    {
+      "q": "Suppose that an electromagnetic instability limits β to (M/mm)^(1/2) in a D-D reactor. Let the magnetic field be limited to 20 Tesla by the strength of the materials. If k_B T_e = k_B T_i = 20 keV, the maximum plasma density that can be contained is ___ × 10^13.",
+      "type": "fill",
+      "a": "2.5",
+      "range": [
+        2,
+        3
+      ]
+    },
+    {
+      "q": "In a plasma with a density gradient, the magnetic field must be ___ where the density is ___.",
+      "type": "multi",
+      "o": [
+        "high, high",
+        "high, low",
+        "low, high",
+        "low, low"
+      ],
+      "a": [
+        "high, low",
+        "low, high"
+      ]
+    },
+    {
+      "q": "If β is high for a uniform plasma at any given temperature, the local value of B can be ___ by the plasma.",
+      "type": "mcq",
+      "o": [
+        "Decreased",
+        "Vanished",
+        "Increased",
+        "unaffected"
+      ],
+      "a": "Decreased"
+    },
+    {
+      "q": "The plasma density in the lower ionosphere has been measured during the satellite re-entry to be about 3 × 10^12 m^-3 at 50 km altitude. What is the corresponding plasma frequency in MHz.",
+      "type": "fill",
+      "a": "15.6",
+      "range": [
+        14,
+        17
+      ]
+    },
+    {
+      "q": "Find the correct statement(s) regarding the plasma oscillations from the following",
+      "type": "multi",
+      "o": [
+        "Plasma oscillations do not have a frequency depending only on density.",
+        "Plasma frequency does not depend on the propagation vector",
+        "The group velocity will be zero for the plasma oscillations",
+        "The disturbance does not propagate in the plasma during plasma oscillations"
+      ],
+      "a": [
+        "Plasma frequency does not depend on the propagation vector",
+        "The group velocity will be zero for the plasma oscillations",
+        "The disturbance does not propagate in the plasma during plasma oscillations"
+      ]
+    },
+    {
+      "q": "At ___ propagation vector k, information travels more slowly than the thermal velocity (v_th)",
+      "type": "mcq",
+      "o": [
+        "small",
+        "constant",
+        "Large",
+        "None of these"
+      ],
+      "a": "small"
+    },
+    {
+      "q": "The ion acoustic waves for small k are the waves with",
+      "type": "mcq",
+      "o": [
+        "Constant frequency",
+        "Constant velocity",
+        "Constant amplitude",
+        "All of the above"
+      ],
+      "a": "Constant velocity"
+    },
+    {
+      "q": "Find the critical density for the cutoff condition ω = ω_p in the case of electromagnetic waves in plasma.",
+      "type": "mcq",
+      "o": [
+        "n = mε₀ω² / e²",
+        "n = mε₀ω / e²",
+        "n = m²ε₀ω² / e²",
+        "n = mε₀ω / e²"
+      ],
+      "a": "n = mε₀ω² / e²"
+    },
+    {
+      "q": "The sound speed of an ion wave in a plasma with k_B T_i = 0 depends on",
+      "type": "mcq",
+      "o": [
+        "Electron temperature only",
+        "Ion temperature only",
+        "Ion temperature and mass",
+        "Electron temperature and ion mass"
+      ],
+      "a": "Electron temperature and ion mass"
+    },
+    {
+      "q": "In a plasma with a density larger than the critical density required for the cutoff condition, ω = ω_pe, the electromagnetic wave",
+      "type": "mcq",
+      "o": [
+        "Always propagate",
+        "sometimes propagate",
+        "Never propagate",
+        "None of the above"
+      ],
+      "a": "Never propagate"
+    },
+    {
+      "q": "The phase velocity of electromagnetic waves in plasma is",
+      "type": "mcq",
+      "o": [
+        "Never > c",
+        "Can be > c",
+        "Never < c",
+        "None of the above"
+      ],
+      "a": "Can be > c"
+    },
+    {
+      "q": "In a laboratory plasma when T_i << T_e i.e., for negligible ion temperature, the ion wave will",
+      "type": "mcq",
+      "o": [
+        "Always exist",
+        "Never exists",
+        "Sometimes exists",
+        "None of the above"
+      ],
+      "a": "Always exist"
+    },
+    {
+      "q": "For the short-wavelength ion acoustic waves (k²λ_D² >> 1 and T_i → 0), the angular frequency is given by",
+      "type": "mcq",
+      "o": [
+        "√(n²e² / ε₀mᵢ)",
+        "√(ne / ε₀mᵢ)",
+        "√(n²e² / ε₀mᵢ²)",
+        "√(ne² / ε₀mᵢ)"
+      ],
+      "a": "√(ne² / ε₀mᵢ)"
+    },
+    {
+      "q": "The ion plasma frequency for the hydrogen plasma, with a density of 10^16 m^-3 is given by (in MHz)",
+      "type": "fill",
+      "a": "21",
+      "range": [
+        20,
+        25
+      ]
+    },
+    {
+      "q": "Due to the adjustment of diffusion rates for a quasineutral plasma, the ions move ___ electrons.",
+      "type": "mcq",
+      "o": [
+        "At the same speed as that of",
+        "Faster than",
+        "Slower than",
+        "None of these"
+      ],
+      "a": "At the same speed as that of"
+    },
+    {
+      "q": "Compute the electron diffusion coefficient in m²s⁻¹ in case of a positive column with no magnetic field with ν = 1.46 × 10^11 and k_B T_e = 2 eV",
+      "type": "fill",
+      "a": "2.4",
+      "range": [
+        1.5,
+        3.5
+      ]
+    },
+    {
+      "q": "In a fully ionized plasma, diffusion across B is mainly due to",
+      "type": "mcq",
+      "o": [
+        "ion-ion collisions",
+        "electron-electron collisions",
+        "ion-electron collisions",
+        "None of these"
+      ],
+      "a": "ion-electron collisions"
+    },
+    {
+      "q": "For the He ion-neutral and electron-neutral collisions, the mobility ratio (μ_e/μ_i) given that the collision frequency is approximately the same for both collisions.",
+      "type": "fill",
+      "a": "3750",
+      "range": [
+        3500,
+        4000
+      ]
+    },
+    {
+      "q": "The loss in the electron's momentum after a head-on collision with a neutral atom is ___ of its initial momentum.",
+      "type": "mcq",
+      "o": [
+        "Half",
+        "Equal",
+        "Twice",
+        "Ten times"
+      ],
+      "a": "Twice"
+    },
+    {
+      "q": "Fick's law of diffusion is a special case of the flux of a species, occurring when",
+      "type": "multi",
+      "o": [
+        "E=0",
+        "E ≠ 0",
+        "Particles are uncharged",
+        "μ = 0"
+      ],
+      "a": [
+        "E=0",
+        "Particles are uncharged",
+        "μ = 0"
+      ]
+    },
+    {
+      "q": "For T_e = T_i and μ_e >> μ_i, the effect of the ambipolar diffusion coefficient ___ of the ion diffusion coefficient.",
+      "type": "mcq",
+      "o": [
+        "One fourth",
+        "Half",
+        "Equal",
+        "Twice"
+      ],
+      "a": "Twice"
+    },
+    {
+      "q": "For the lowest diffusion mode (one peak between two slabs), the density distribution depends on",
+      "type": "multi",
+      "o": [
+        "Distance between the slabs",
+        "Diffusion coefficient",
+        "Time constant",
+        "Initial density"
+      ],
+      "a": [
+        "Distance between the slabs",
+        "Diffusion coefficient",
+        "Time constant",
+        "Initial density"
+      ]
+    },
+    {
+      "q": "Consider a weakly ionized plasma in a magnetic field. In the absence of collisions, particles would not diffuse in",
+      "type": "mcq",
+      "o": [
+        "Parallel direction",
+        "Anti-parallel direction",
+        "Perpendicular direction",
+        "All the directions"
+      ],
+      "a": "Perpendicular direction"
+    },
+    {
+      "q": "In diffusion parallel and perpendicular to B, the diffusion coefficient is proportional to ___ and ___ respectively.",
+      "type": "mcq",
+      "o": [
+        "ν, ν",
+        "ν⁻¹, ν",
+        "ν, ν⁻¹",
+        "ν⁻¹, ν⁻¹"
+      ],
+      "a": "ν⁻¹, ν"
+    },
+    {
+      "q": "In case of two-stream instability, for a sufficiently small y, the plasma is ___",
+      "type": "mcq",
+      "o": [
+        "In equilibrium",
+        "In unstable-equilibrium",
+        "Stable",
+        "Unstable"
+      ],
+      "a": "Unstable"
+    },
+    {
+      "q": "The diffusion of particles in a direction perpendicular to B is always ___ in the direction parallel to B",
+      "type": "mcq",
+      "o": [
+        "Negligible",
+        "Less than",
+        "Greater than",
+        "Zero"
+      ],
+      "a": "Less than"
+    },
+    {
+      "q": "The diffusion of nitrogen into the metallic lattice is done by dissociating it with the help of",
+      "type": "multi",
+      "o": [
+        "Plasma",
+        "Gas",
+        "Solid",
+        "Salt bath"
+      ],
+      "a": [
+        "Plasma",
+        "Gas",
+        "Salt bath"
+      ]
+    },
+    {
+      "q": "If the interaction between the electrons and the ions are not taken into account, the diffusion of electrons is ___ and the diffusion of ions ___ respectively.",
+      "type": "mcq",
+      "o": [
+        "Zero, constant",
+        "Constant, zero",
+        "Decreased, increased",
+        "Increased, constant"
+      ],
+      "a": "Decreased, increased"
+    },
+    {
+      "q": "For a 100-eV plasma in a 1-T field, where T_e = T_i, σ = 9.61 × 10^5 Ohm⁻¹ m⁻¹, and having density of 10^19 m^-3, the classical diffusion coefficient (cm²/s) is ___",
+      "type": "fill",
+      "a": "3.33",
+      "range": [
+        2,
+        5
+      ]
+    },
+    {
+      "q": "In the process of nitriding of the surface of the steel, the presence of hydrogen is necessary for the",
+      "type": "multi",
+      "o": [
+        "Recombination",
+        "Ionization",
+        "Diffusion",
+        "More hardness"
+      ],
+      "a": [
+        "Diffusion",
+        "More hardness"
+      ]
+    },
+    {
+      "q": "In a fully ionized plasma with T_e = T_i, the classical diffusion coefficient ___ with increasing temperature.",
+      "type": "mcq",
+      "o": [
+        "Is always zero",
+        "Remains constant",
+        "Decreases",
+        "Increases"
+      ],
+      "a": "Decreases"
+    },
+    {
+      "q": "The process in which the laser light is absorbed by the electrons in ionizing plasma while colliding with the ions is known as",
+      "type": "mcq",
+      "o": [
+        "Nitriding",
+        "Recombination",
+        "Carburizing",
+        "Inverse-Bremsstrahlung"
+      ],
+      "a": "Inverse-Bremsstrahlung"
+    },
+    {
+      "q": "Some of the advantages of using plasma in the surface engineering are",
+      "type": "multi",
+      "o": [
+        "Requirement of post treatment",
+        "Low emission of pollutants",
+        "Minimal changes in dimensions",
+        "Flexible"
+      ],
+      "a": [
+        "Low emission of pollutants",
+        "Minimal changes in dimensions",
+        "Flexible"
+      ]
+    },
+    {
+      "q": "The CO₂ laser operates at λ = 10.6 μm in a linear fusion reactor. The critical density of plasma (m⁻³) for trapping the radiation is approximately of the order of ___ × 10^24.",
+      "type": "fill",
+      "a": "9.9",
+      "range": [
+        8,
+        12
+      ]
+    }
+  ]
+}

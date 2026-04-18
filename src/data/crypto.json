@@ -1,0 +1,721 @@
+[{
+  "id": "cryptography_week1",
+  "title": "Cryptography - Week 1: Assignment 1",
+  "weekCount": 1,
+  "weekLabels": {
+    "1": "Introduction to Cryptography"
+  },
+  "questions": [
+    {
+      "q": "A traditional cryptosystem consists of ..........",
+      "o": ["three tuple", "four tuple", "five tuple", "six tuple"],
+      "a": "five tuple"
+    },
+    {
+      "q": "Let P, C, K denote plaintext space, ciphertext space and key space respectively. In Shift Cipher, P = C = K = Z₂₆. If the key for Shift Cipher is k = 12 and plaintext is 21 then ciphertext is",
+      "o": ["6", "7", "8", "9"],
+      "a": "7"
+    },
+    {
+      "q": "Caesar Cipher is an example of",
+      "o": ["Poly-alphabetic Cipher", "Mono-alphabetic Cipher", "both (a) and (b)", "neither (a) nor (b)"],
+      "a": "Mono-alphabetic Cipher"
+    },
+    {
+      "q": "Shift cipher is secure. The above statement is ......",
+      "o": ["True", "False"],
+      "a": "False"
+    },
+    {
+      "q": "The key-space for Vigenere cipher of length m (m is a positive integer) is",
+      "o": ["(Z₂₆)^m", "(Z)^m", "Z", "None of the above"],
+      "a": "(Z₂₆)^m"
+    },
+    {
+      "q": "Which are the most frequently found letters in the English language?",
+      "o": ["e, a", "e, o", "e, t", "e, i"],
+      "a": "e, t"
+    },
+    {
+      "q": "If the sender and receiver use different keys, the system is referred to as ..........",
+      "o": ["symmetric system", "asymmetric system", "none of these"],
+      "a": "asymmetric system"
+    },
+    {
+      "q": ".......... is the concept that tells us about the replacement of every alphabet and the entire series gets 'shifted' by some fixed quantity.",
+      "o": ["Block cipher", "Playfair cipher", "Vegenere cipher", "Shift cipher"],
+      "a": "Shift cipher"
+    },
+    {
+      "q": "Suppose the ciphertext for Caesar cipher is \"SDUWB\". Which of the following is the corresponding plaintext?",
+      "o": ["parti", "block", "party", "none of these"],
+      "a": "party"
+    },
+    {
+      "q": "Cryptography works for",
+      "o": ["only Entity authentication", "only Non repudiation of message", "only Confidentiality", "All of them"],
+      "a": "All of them"
+    }
+  ]
+},
+{
+  "id": "cryptography_week2",
+  "title": "Cryptography - Week 2: Assignment 2",
+  "weekCount": 1,
+  "weekLabels": {
+    "2": "Data Encryption Standard (DES) & Perfect Secrecy"
+  },
+  "questions": [
+    {
+      "q": "What is the size of plaintext in Data Encryption Standard (DES)?",
+      "o": ["28", "54", "64", "92"],
+      "a": "64"
+    },
+    {
+      "q": "DES is a ....... round Feistel cipher having block length ..........",
+      "o": ["16, 64", "8, 56", "16, 16", "16, 32"],
+      "a": "16, 64"
+    },
+    {
+      "q": "What kind of cipher DES is?",
+      "o": ["block cipher", "stream cipher", "bit cipher", "permutation cipher"],
+      "a": "block cipher"
+    },
+    {
+      "q": "A cryptosystem has perfect secrecy if Pr[x|y] = Pr[x] for all x ∈ P, y ∈ C, where P and C are the plaintext space and ciphertext space respectively. The above statement is ..........",
+      "o": ["True", "False"],
+      "a": "True"
+    },
+    {
+      "q": "For a stream cipher, the plaintext and the key are given by 1000 and 0100, respectively. Then the ciphertext is ......",
+      "o": ["1111", "0000", "1100", "0011"],
+      "a": "1100"
+    },
+    {
+      "q": "What is the size of output produced by each S-box in DES algorithm?",
+      "o": ["8", "4", "2", "16"],
+      "a": "4"
+    },
+    {
+      "q": "Consider one bit encryption C = P ⊕ K and Pr(K=0) = Pr(K=1) = 0.5, Pr(P=0) = 0.6, Pr(P=1) = 0.4. Then Pr(P=0|C=1) is ..........",
+      "o": ["0.5", "0.4", "0.6", "None of these"],
+      "a": "0.6"
+    },
+    {
+      "q": "How many rounds does a Data Encryption Standard (DES) system have with an initial and final permutation block?",
+      "o": ["16", "8", "32", "None of these"],
+      "a": "16"
+    },
+    {
+      "q": "One-time pad possesses perfect secrecy. The above statement is .......",
+      "o": ["True", "False"],
+      "a": "True"
+    },
+    {
+      "q": "The key size of DES is .......",
+      "o": ["48", "32", "64", "56"],
+      "a": "56"
+    }
+  ]
+},
+{
+  "id": "cryptography_week3",
+  "title": "Cryptography - Week 3: Assignment 3",
+  "weekCount": 1,
+  "weekLabels": {
+    "3": "Number Theory & Group Theory"
+  },
+  "questions": [
+    {
+      "q": "The solution of 7x ≡ 2 (mod 11) is ..........",
+      "o": ["5", "7", "9", "11"],
+      "a": "5"
+    },
+    {
+      "q": "The multiplicative inverse of 1234 mod 4321 is ..........",
+      "o": ["1221", "3239", "3219", "982"],
+      "a": "3239"
+    },
+    {
+      "q": "Let (R, +, ·) be a ring with two binary operations '+' (addition) and '·' (multiplication). For a, b, c ∈ R, a·(b+c) = a·c + b·c is the representation for which property?",
+      "o": ["Associative property", "Distribution property", "Commutative property", "None of these"],
+      "a": "None of these"
+    },
+    {
+      "q": "A group (G, *) (* is a binary operation) with commutative property is called .....",
+      "o": ["finite group", "non-abelian group", "abelian group", "none of these"],
+      "a": "abelian group"
+    },
+    {
+      "q": "(Z₁₀, +) is a cyclic group. The above statement is .....",
+      "o": ["True", "False"],
+      "a": "True"
+    },
+    {
+      "q": "(Zₙ \\ {0}, ·) is a group if n = ......",
+      "o": ["10", "11", "4", "6"],
+      "a": "11"
+    },
+    {
+      "q": "If a ≡ a₁ (mod m) and b ≡ b₁ (mod m) then: (i) a+b ≡ a₁+b₁ (mod m), (ii) a·b ≡ a₁·b₁ (mod m). Which of the following is true?",
+      "o": ["(i) is true but (ii) is false", "(i) is false but (ii) is true", "both (i) & (ii) are true", "both (i) & (ii) are false"],
+      "a": "both (i) & (ii) are true"
+    },
+    {
+      "q": "The generator of the group (Z₁₀, +) is ..........",
+      "o": ["2", "3", "5", "None of these"],
+      "a": "3"
+    },
+    {
+      "q": "The order of 3 in the group (Z₁₃ \\ {0}, ·) is ................",
+      "o": ["3", "10", "11", "12"],
+      "a": "3"
+    },
+    {
+      "q": "The solution of equation 7x + 3 ≡ 7 (mod 19) is ..........",
+      "o": ["7", "6", "13", "11"],
+      "a": "6"
+    }
+  ]
+},
+{
+  "id": "cryptography_week4",
+  "title": "Cryptography - Week 4: Assignment 4",
+  "weekCount": 1,
+  "weekLabels": {
+    "4": "Polynomials, Number Theory & Quadratic Residues"
+  },
+  "questions": [
+    {
+      "q": "x³ + x + 1 over ℝ is a ..........",
+      "o": ["reducible polynomial", "irreducible polynomial", "both (a) and (b)", "neither (a) nor (b)"],
+      "a": "reducible polynomial"
+    },
+    {
+      "q": "Let f(x) = 2x² + 3x + 3 and g(x) = 3x² + 2x + 1. Then the degree of f(x) + g(x) over Z₅ is",
+      "o": ["3", "2", "1", "0"],
+      "a": "0"
+    },
+    {
+      "q": "What is the remainder when 3⁴⁴⁴ + 4³³³ is divided by 5?",
+      "o": ["0", "1", "2", "3"],
+      "a": "0"
+    },
+    {
+      "q": "If p is an odd prime, then there are .......... quadratic residues.",
+      "o": ["p", "p − 1", "(p−1)/2", "(p+1)/2"],
+      "a": "(p−1)/2"
+    },
+    {
+      "q": "The quadratic residues mod 11 are ........",
+      "o": ["1, 3, 4, 5, 9", "1, 2, 3, 4", "1, 3, 5, 7, 8, 9", "None of these"],
+      "a": "1, 3, 4, 5, 9"
+    },
+    {
+      "q": "What is the remainder when 6⁶ is divided by 7?",
+      "o": ["1", "2", "4", "6"],
+      "a": "1"
+    },
+    {
+      "q": "Let p = 8 and q = 19. Then φ(pq) = ........",
+      "o": ["70", "57", "38", "72"],
+      "a": "72"
+    },
+    {
+      "q": "Last digit of 3²⁰²² ..........",
+      "o": ["3", "5", "7", "9"],
+      "a": "9"
+    },
+    {
+      "q": "If gcd(a, n) = 1, then a^φ(n) ≡ 1 (mod n), where φ(n) is Euler's totient function. The above statement is ......",
+      "o": ["True", "False"],
+      "a": "True"
+    },
+    {
+      "q": "Let f(x) = 3x³ + 2x + 1 and g(x) = x² + 4x + 1. Then the degree of f(x) · g(x) over Z₅ is",
+      "o": ["3", "2", "4", "5"],
+      "a": "5"
+    }
+  ]
+},
+{
+  "id": "cryptography_week5",
+  "title": "Cryptography - Week 5: Assignment 5",
+  "weekCount": 1,
+  "weekLabels": {
+    "5": "AES, Public Key Cryptography & RSA"
+  },
+  "questions": [
+    {
+      "q": "For the AES-128 algorithm, there are ___ similar rounds and ___ round(s) is/are different.",
+      "o": ["2 pair of 5 similar rounds; every alternate", "9; the last", "8; the first and last", "10; no"],
+      "a": "9; the last"
+    },
+    {
+      "q": "Which of the 4 operations are false for each round in the AES algorithm? i) Substitute Bytes, ii) Shift Columns, iii) Mix Rows, iv) Add Round Key",
+      "o": ["i only", "ii, iii and iv", "ii and iii", "only iv"],
+      "a": "ii and iii"
+    },
+    {
+      "q": "The 4 × 4 byte matrices in the AES algorithm are called",
+      "o": ["States", "Words", "Transitions", "Permutations"],
+      "a": "States"
+    },
+    {
+      "q": "A public key cryptosystem uses",
+      "o": ["one key", "two keys", "three keys", "four keys"],
+      "a": "two keys"
+    },
+    {
+      "q": "Merkle-Hellman Knapsack cryptosystem is based on the ___ problem.",
+      "o": ["Sum-Finding Problem", "Subset-Sum Problem", "Integer-Finding Problem", "None of these"],
+      "a": "Subset-Sum Problem"
+    },
+    {
+      "q": "In RSA, φ(n) = ___ in terms of p and q where n = pq, φ is Euler's phi function and p, q are primes.",
+      "o": ["p/q", "pq", "(p−1)(q−1)", "(p+1)(q+1)"],
+      "a": "(p−1)(q−1)"
+    },
+    {
+      "q": "Suppose A and B agree to use the prime p = 5 and the primitive root g = 2. A chooses the secret key a = 3 and B chooses the secret key b = 4. Then, using Diffie-Hellman Key Exchange Protocol, the common secret key shared between A and B is ___.",
+      "o": ["11", "3", "1", "5"],
+      "a": "1"
+    },
+    {
+      "q": "In a knapsack cryptosystem, the secret key contains a sequence of integers which is ___.",
+      "o": ["super-increasing", "randomly chosen", "super-decreasing", "none of these"],
+      "a": "super-increasing"
+    },
+    {
+      "q": "The security of Diffie-Hellman key exchange protocol is based on the difficulty of",
+      "o": ["factorization problem", "discrete log problem", "subset-sum problem", "none of these"],
+      "a": "discrete log problem"
+    },
+    {
+      "q": "In RSA cryptosystem, the public key (n, e) is given by (n = 187, e = 7). Then the secret key d is",
+      "o": ["23", "24", "11", "19"],
+      "a": "23"
+    }
+  ]
+},
+{
+  "id": "cryptography_week6",
+  "title": "Cryptography - Week 6: Assignment 6",
+  "weekCount": 1,
+  "weekLabels": {
+    "6": "Elliptic Curve Cryptography & Primality Testing"
+  },
+  "questions": [
+    {
+      "q": "In Elliptic Curve Cryptography, the inverse of point P = (x₁, y₁) is ___ with respect to the elliptic curve addition operation.",
+      "o": ["(−x₁, y₁)", "(−x₁, −y₁)", "(x₁, −y₁)", "none of these above"],
+      "a": "(x₁, −y₁)"
+    },
+    {
+      "q": "Calculate 5¹¹⁷ modulo 19 using square and multiply algorithm.",
+      "o": ["1", "3", "4", "5"],
+      "a": "1"
+    },
+    {
+      "q": "Fermat's primality test is a ___ algorithm for primality testing.",
+      "o": ["approximation", "probabilistic", "deterministic", "None of these"],
+      "a": "probabilistic"
+    },
+    {
+      "q": "Total number of points on the Elliptic curve E: Y² = X³ + X over Z₁₇ excluding the point at infinity is ___.",
+      "o": ["12", "17", "15", "13"],
+      "a": "15"
+    },
+    {
+      "q": "Let, an ElGamal Cryptosystem involves prime p = 107, generator g = 2, secret exponent x = 67. Then the public key is given by ___.",
+      "o": ["54", "87", "94", "97"],
+      "a": "94"
+    },
+    {
+      "q": "Suppose E is a non-singular elliptic curve. Then (E, +) is ___.",
+      "o": ["abelian group", "not abelian group", "not a group", "none of the above"],
+      "a": "abelian group"
+    },
+    {
+      "q": "The elliptic curve ___ is non-singular over Z₅.",
+      "o": ["y² = x³ + 2x + 2", "y² = x³ + 4x + 1", "y² = x³ + 5x", "y² = x³ + 3x + 1"],
+      "a": "y² = x³ + 4x + 1"
+    },
+    {
+      "q": "Let Q = (3, 8) be a point on an Elliptic Curve y² = x³ − 5x + 1 over Z₁₇. Then 2Q denotes the point",
+      "o": ["(2, 4)", "(2, 16)", "(12, 16)", "(3, 9)"],
+      "a": "(2, 4)"
+    },
+    {
+      "q": "If Fermat primality testing returns n is composite, then",
+      "o": ["n may be prime", "n is definitely composite", "n may be composite", "there is no conclusion"],
+      "a": "n is definitely composite"
+    },
+    {
+      "q": "Consider the Elliptic Curve y² = x³ − 5x + 1 over Z₁₇. Let P₁ = (3, 8) and P₂ = (10, 13) be two points on the curve. Then P₁ + P₂ denotes the point ___.",
+      "o": ["(0, 16)", "(3, 9)", "(3, 6)", "(6, 4)"],
+      "a": "(0, 16)"
+    }
+  ]
+},
+{
+  "id": "cryptography_week7",
+  "title": "Cryptography - Week 7: Assignment 7",
+  "weekCount": 1,
+  "weekLabels": {
+    "7": "Chinese Remainder Theorem, Rabin & Jacobi Symbol"
+  },
+  "questions": [
+    {
+      "q": "If x ≡ 4 (mod 17), x ≡ 3 (mod 11), then x ≡ ___ (mod 187).",
+      "o": ["32", "157", "34", "23"],
+      "a": "157"
+    },
+    {
+      "q": "Rabin cryptosystem is secure under the hardness of ___.",
+      "o": ["decoding problem", "discrete logarithm problem", "factorization", "Subset-sum"],
+      "a": "factorization"
+    },
+    {
+      "q": "Let p and q be two distinct odd primes. Then (p/q) = ___ (q/p).",
+      "o": ["(−1)^((p+1)/2 · (q+1)/2)", "0", "(−1)^((p−1)/2 · (q−1)/2)", "none of the above"],
+      "a": "(−1)^((p−1)/2 · (q−1)/2)"
+    },
+    {
+      "q": "(11/51) + (7/11) = ___.",
+      "o": ["1", "0", "2", "-1"],
+      "a": "0"
+    },
+    {
+      "q": "All quadratic residues modulo 17 are ___.",
+      "o": ["1, 2, 4, 8, 9, 13, 14, 16", "1, 2, 4, 8, 9, 11, 15, 16", "1, 2, 3, 8, 9, 13, 15, 16", "1, 2, 4, 8, 9, 13, 15, 16"],
+      "a": "1, 2, 4, 8, 9, 13, 15, 16"
+    },
+    {
+      "q": "Let p, q are odd positive integers. Then (p/q) = −(q/p) if",
+      "o": ["p ≡ q ≡ 3 (mod 4)", "p ≡ q ≡ 1 (mod 4)", "p ≡ q ≡ 2 (mod 4)", "none of these above"],
+      "a": "p ≡ q ≡ 3 (mod 4)"
+    },
+    {
+      "q": "Using Rabin cryptosystem with n = 161, encrypt message m = 24. The Ciphertext is ___.",
+      "o": ["47", "44", "65", "93"],
+      "a": "93"
+    },
+    {
+      "q": "Quadratic non-residues modulo 19 are ___.",
+      "o": ["2, 3, 8, 10, 12, 13, 14, 17, 18", "2, 3, 8, 11, 12, 13, 14, 15, 18", "2, 4, 8, 10, 12, 13, 14, 15, 18", "2, 3, 8, 10, 12, 13, 14, 15, 18"],
+      "a": "2, 3, 8, 10, 12, 13, 14, 15, 18"
+    },
+    {
+      "q": "Let n be an odd positive integer. Then (−1/n) = ___.",
+      "o": ["(−1)^((n−2)/2)", "(−1)^((3n+1)/2)", "(−1)^((n−1)/2)", "none of these above"],
+      "a": "(−1)^((n−1)/2)"
+    },
+    {
+      "q": "Evaluate (4015/331).",
+      "o": ["0", "2", "-1", "1"],
+      "a": "1"
+    }
+  ]
+},
+{
+  "id": "cryptography_week8",
+  "title": "Cryptography - Week 8: Assignment 8",
+  "weekCount": 1,
+  "weekLabels": {
+    "8": "Digital Signatures, Hash Functions & Authentication"
+  },
+  "questions": [
+    {
+      "q": "Digital signature does not provide ___ for the message.",
+      "o": ["Authentication", "Non-repudiation", "Confidentiality", "Integrity"],
+      "a": "Confidentiality"
+    },
+    {
+      "q": "Authentication of the data origin needs a ___.",
+      "o": ["Message Authentication Code", "Message Detection Code", "both (a) and (b)", "neither (a) nor (b)"],
+      "a": "Message Authentication Code"
+    },
+    {
+      "q": "Hash function usually takes an arbitrary size of data as input and returns",
+      "o": ["a permutation on input data", "a small flexible size of data", "a fixed size of data", "none of the above"],
+      "a": "a fixed size of data"
+    },
+    {
+      "q": "Which of the following protocols allows two parties to establish a common secret session key over unsafe channel?",
+      "o": ["ElGamal-Shamir", "Micali-Schnorr", "Miller-Rabin", "Diffie-Hellman"],
+      "a": "Diffie-Hellman"
+    },
+    {
+      "q": "Consider the following RSA signature parameters: a public exponent e = 3 and n = 253. Then the private key component d for the scheme is ___.",
+      "o": ["251", "89", "159", "147"],
+      "a": "147"
+    },
+    {
+      "q": "Which of the following indicates a hash collision?",
+      "o": ["There are two hash values for one message", "There are two distinct hash values for two distinct messages", "There is one hash value for two messages", "There is always the same hash value"],
+      "a": "There is one hash value for two messages"
+    },
+    {
+      "q": "When data arrives at receiver exactly as they were sent, it is called",
+      "o": ["message confidentiality", "message splashing", "message integrity", "message sending"],
+      "a": "message integrity"
+    },
+    {
+      "q": "It is extremely difficult or impossible to create the message if the message digest is given. The feature is called ___.",
+      "o": ["Weak collision resistance", "One-wayness", "Strong collision resistance", "none of the above"],
+      "a": "One-wayness"
+    },
+    {
+      "q": "Message Authentication Code generates",
+      "o": ["large block of data", "small block of data", "no data", "none of the above"],
+      "a": "small block of data"
+    },
+    {
+      "q": "Certification authority issues the digital certificate which must include",
+      "o": ["the signer's private key and identity", "the certificate authority's private key", "the signer's public key and identity", "a certificate revocation list"],
+      "a": "the signer's public key and identity"
+    }
+  ]
+},
+{
+  "id": "cryptography_week9",
+  "title": "Cryptography - Week 9: Assignment 9",
+  "weekCount": 1,
+  "weekLabels": {
+    "9": "Hash Functions, SHA & Universal Hashing"
+  },
+  "questions": [
+    {
+      "q": "Given the following input (344, 2022, 2017, 8998, 9477, 678, 11497) and the hash function x mod 10, which of the following statements are true? i. 2017, 9477, 11497 hash to the same value. ii. 344, 2022, 8998 hash to the same value. iii. All elements hash to the same value. iv. Each element hashes to a different value.",
+      "o": ["i only", "ii only", "iii or iv", "i and ii only"],
+      "a": "i only"
+    },
+    {
+      "q": "Which scheme uses a randomization approach?",
+      "o": ["hashing by division", "hashing by multiplication", "universal hashing", "open addressing"],
+      "a": "universal hashing"
+    },
+    {
+      "q": "Consider the statement: 'Collisions can be reduced by choosing a hash function randomly in a way that is independent of the keys that are actually to be stored.' The above statement is ....................",
+      "o": ["False", "True"],
+      "a": "True"
+    },
+    {
+      "q": "When a hash function is used to provide message authentication, the hash function value is referred to as",
+      "o": ["Message Field", "Message Digest", "Message Score", "Message Leap"],
+      "a": "Message Digest"
+    },
+    {
+      "q": "'RSA encryption is faster than ElGamal encryption.' The above statement is ....................",
+      "o": ["true", "false"],
+      "a": "true"
+    },
+    {
+      "q": "A cryptographic hash function is an equation used to verify the ........ of data.",
+      "o": ["Variety", "Validity", "Veracity", "None of the mentioned above"],
+      "a": "Validity"
+    },
+    {
+      "q": "Which of the following is not a property of Hash Function?",
+      "o": ["Pre-Image Resistance", "Compression", "Fixed Length Output", "None of the above"],
+      "a": "None of the above"
+    },
+    {
+      "q": "What is the number of round computation steps in the SHA-256 algorithm?",
+      "o": ["80", "76", "64", "70"],
+      "a": "64"
+    },
+    {
+      "q": "What is the maximum length of the message (in bits) that can be taken by SHA-512?",
+      "o": ["2¹²⁸", "2³²", "2¹⁹²", "2⁶⁴"],
+      "a": "2¹²⁸"
+    },
+    {
+      "q": "In SHA-512, the message is divided into blocks of size .......... bits for the hash computation.",
+      "o": ["1024", "512", "256", "64"],
+      "a": "1024"
+    }
+  ]
+},
+{
+  "id": "cryptography_week10",
+  "title": "Cryptography - Week 10: Assignment 10",
+  "weekCount": 1,
+  "weekLabels": {
+    "10": "Cryptanalysis & Attack Models"
+  },
+  "questions": [
+    {
+      "q": "The attacker ........................... in known plaintext attack.",
+      "o": ["knows only the ciphertext to be decrypted", "has a collection of plaintext-ciphertext pairs", "can select the plaintext to be encrypted", "can select any ciphertext and study the corresponding plaintext"],
+      "a": "has a collection of plaintext-ciphertext pairs"
+    },
+    {
+      "q": "Using Differential Cryptanalysis, the minimum computations required to decipher the DES algorithm is........................",
+      "o": ["2³²", "2⁶⁴", "2⁴⁷", "2⁵¹"],
+      "a": "2⁴⁷"
+    },
+    {
+      "q": "A signature scheme is said to be computationally secure if",
+      "o": ["it is infeasible to verify message-signature pair for an adversary", "the adversary can not produce a valid message-signature pair given only the verification key", "the cost and time required to break the cipher is unbearable", "all of the above"],
+      "a": "the adversary can not produce a valid message-signature pair given only the verification key"
+    },
+    {
+      "q": "In cryptography, a block cipher is a ................ algorithm operating on fixed-length groups of bits, called blocks.",
+      "o": ["deterministic", "probabilistic", "both deterministic and probabilistic", "None of deterministic and probabilistic"],
+      "a": "deterministic"
+    },
+    {
+      "q": "Consider the following statements: (i) One-way function is easy to compute on a given input. (ii) One-way function is computationally hard to reverse. Which of the above statement/statements is/are true about one-way function?",
+      "o": ["only (i)", "only (ii)", "both (i) and (ii)", "neither (i) nor (ii)"],
+      "a": "both (i) and (ii)"
+    },
+    {
+      "q": "Which of the following is a part of Hellman table?",
+      "o": ["linear attack", "boomerang attack", "time/memory trade-off attack", "None of these above"],
+      "a": "time/memory trade-off attack"
+    },
+    {
+      "q": "To construct certain approximations to gain an expression for the whole block cipher, the piling-up lemma is used in ....................",
+      "o": ["linear cryptanalysis", "correlation cryptanalysis", "differential cryptanalysis", "None of these above"],
+      "a": "linear cryptanalysis"
+    },
+    {
+      "q": "An attack on a ciphertext message where the attacker attempts to use all possible permutations of keys is called:",
+      "o": ["Brute-force attack", "Birthday attack", "Known-Plaintext attack", "Chosen-plaintext attack"],
+      "a": "Brute-force attack"
+    },
+    {
+      "q": "................ are in the nature of eavesdropping on transmissions or monitoring of transmissions.",
+      "o": ["Active attacks", "Passive attacks", "Both (a) and (b)", "None of the above"],
+      "a": "Passive attacks"
+    },
+    {
+      "q": "The piling-up lemma deals with binary variables which are ___.",
+      "o": ["dependent", "independent", "conditionally independent", "None of these above"],
+      "a": "independent"
+    }
+  ]
+},
+{
+  "id": "cryptography_week11",
+  "title": "Cryptography - Week 11: Assignment 11",
+  "weekCount": 1,
+  "weekLabels": {
+    "11": "Advanced Cryptography: IBE, ABE, Secret Sharing & LFSR"
+  },
+  "questions": [
+    {
+      "q": "Let G, Gᴛ be multiplicative cyclic groups of order p (prime). Consider e: G × G → Gᴛ be a bilinear map, then for all g, h ∈ G which of the following is correct?",
+      "o": ["e(g¹¹, h⁷) = e(g, h)⁷⁷", "e(g¹², h⁸) = e(g, h)⁴", "e(g⁶, h³) = e(g, h)³", "e(g², h⁴) = e(g, h)⁶"],
+      "a": "e(g¹¹, h⁷) = e(g, h)⁷⁷"
+    },
+    {
+      "q": "The 'SNOW 1.0' stream cipher works on .............-bit words and supports both ,....................-bit and .....................-bit keys.",
+      "o": ["32, 128, 256", "1024, 128, 512", "32, 128, 128", "64, 512, 64"],
+      "a": "32, 128, 256"
+    },
+    {
+      "q": "Attribute-based encryption (ABE) is one of ................ mechanism.",
+      "o": ["one-to-one encryption", "one-to-many encryption", "many-to-one encryption", "both one-to-one and many-to-one encryption"],
+      "a": "one-to-many encryption"
+    },
+    {
+      "q": "Consider the following statements: (i) Attribute-based encryption is a type of symmetric-key cryptosystem, in which the secret keys of user or the ciphertexts are dependent upon attributes. (ii) In Identity Base Encryption (IBE), the public key of a user is some unique information about the identity of the user (e.g. a user's email address). Which of the following option is correct?",
+      "o": ["Only (i) is true", "Only (ii) is true", "(i) and (ii) both are true", "(i) and (ii) both are false"],
+      "a": "Only (ii) is true"
+    },
+    {
+      "q": "The basic idea of Adi Shamir's threshold secret sharing scheme is that, ___ points are sufficient to define a polynomial of degree n.",
+      "o": ["n − 2", "n", "n + 1", "n − 1"],
+      "a": "n + 1"
+    },
+    {
+      "q": "If a LFSR consists ℓ-bit seed, then what is the maximum period of this LFSR?",
+      "o": ["2^ℓ − 1", "ℓ²", "ℓ³", "2ℓ + 1"],
+      "a": "2^ℓ − 1"
+    },
+    {
+      "q": "An Identity-based encryption (IBE) scheme is a ___.",
+      "o": ["Public-key cryptosystem", "Symmetric cryptosystem", "SSL protocol", "None of these"],
+      "a": "Public-key cryptosystem"
+    },
+    {
+      "q": "The security of Boneh and Franklin's IBE scheme depends on the hardness of the .................... assumption.",
+      "o": ["Bilinear Diffie-Hellman (BDH)", "Multilinear Diffie-Hellman (MDH)", "Hybrid Multilinear Diffie-Hellman (HMDH)", "None of the above"],
+      "a": "Bilinear Diffie-Hellman (BDH)"
+    },
+    {
+      "q": "In one-to-one Public Key Encryption (PKE) system, which of the following is correct?",
+      "o": ["The encryptor generates (public key, secret key) pair", "The decryptor generates (public key, secret key) pair", "Both the encryptor and decryptor generate (public key, secret key) pair", "A central authority generates (public key, secret key) pair"],
+      "a": "The decryptor generates (public key, secret key) pair"
+    },
+    {
+      "q": "A (k, n) threshold scheme is a scheme where a secret s can be divided into n pieces, in such a way that knowledge of .......... or more from the n pieces allows s to be recovered, but knowledge of .............. or fewer provides no information about s.",
+      "o": ["n, n − 1", "k + n, k − n", "k, k − 1", "None of these"],
+      "a": "k, k − 1"
+    }
+  ]
+},
+{
+  "id": "cryptography_week12",
+  "title": "Cryptography - Week 12: Assignment 12",
+  "weekCount": 1,
+  "weekLabels": {
+    "12": "Functional Encryption, PGP, SSL & Homomorphic Encryption"
+  },
+  "questions": [
+    {
+      "q": "Which one of the following is not an all-or-nothing protocol?",
+      "o": ["ElGamal encryption", "Functional encryption", "RSA encryption", "Identity-based encryption"],
+      "a": "Functional encryption"
+    },
+    {
+      "q": "In general a functional encryption scheme returns ................................. at decryption.",
+      "o": ["the original message", "a pseudorandom number", "a common reference string", "a function of the message"],
+      "a": "a function of the message"
+    },
+    {
+      "q": "Which of the following service(s) is(are) provided by pretty good privacy (PGP)?",
+      "o": ["Only Confidentiality", "Only Authentication", "Only Compression", "All of the above"],
+      "a": "All of the above"
+    },
+    {
+      "q": "The SSL record protocol is used to ...................... between client and server.",
+      "o": ["exchange keys", "maintain only confidentiality", "provide only message integrity", "provide confidentiality and message integrity"],
+      "a": "provide confidentiality and message integrity"
+    },
+    {
+      "q": "In the SSL Protocol, each upper layer message if fragmented into a maximum of ............ bytes.",
+      "o": ["2¹⁶", "2³²", "2¹⁴", "2¹²"],
+      "a": "2¹⁴"
+    },
+    {
+      "q": "For encrypting a message, pretty good privacy (PGP) security system uses",
+      "o": ["only private-key cryptosystems", "only public-key cryptosystems", "both public-key and private-key cryptosystems", "none of the above"],
+      "a": "both public-key and private-key cryptosystems"
+    },
+    {
+      "q": "Which of the following hash algorithm is used in the DSS signature?",
+      "o": ["MD5", "SHA-2", "SHA-1", "SHA-3"],
+      "a": "SHA-1"
+    },
+    {
+      "q": "Consider the statement: 'RSA is a fully homomorphic cryptosystem but ElGamal is a partially homomorphic cryptosystem.' The above statement is ..............",
+      "o": ["true", "false"],
+      "a": "false"
+    },
+    {
+      "q": "If an attacker can solve discrete logarithm problem, then he can recover the message from the ciphertext, which has been generated using ................ encryption.",
+      "o": ["RSA", "Elgamal", "Knapsack Cryptosystem", "AES"],
+      "a": "Elgamal"
+    },
+    {
+      "q": "Cryptanalysis is used ..........",
+      "o": ["to increase the speed of encryption", "to find some insecurity in a cryptographic scheme", "to encrypt the data", "to make new ciphers"],
+      "a": "to find some insecurity in a cryptographic scheme"
+    }
+  ]
+}
+]
